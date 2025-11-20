@@ -1,4 +1,0 @@
-### Visualisasi Peta Data Tematik
-
-Fitur inti dari aplikasi ini adalah modul visualisasi data tematik interaktif, yang dikembangkan menggunakan **Vue.js** dan diintegrasikan dengan pustaka pemetaan (kemungkinan **Leaflet** atau Mapbox). Modul ini bertujuan untuk menyajikan **Sebaran Jumlah Koperasi berdasarkan Kecamatan di Kabupaten Semarang** secara geografis. Pengguna dapat dengan mudah mengidentifikasi wilayah dengan konsentrasi koperasi aktif dan tidak aktif tertinggi melalui skema pewarnaan (*choropleth map*). Saat kursor diarahkan ke suatu wilayah (misalnya, **UNGARAN BARAT**), sebuah *tooltip* informatif akan muncul, menampilkan metrik utama seperti jumlah Koperasi Aktif dan Tidak Aktif. Ini memberikan gambaran yang cepat dan intuitif bagi *stakeholder* untuk analisis dan pengambilan keputusan terkait pengembangan koperasi di wilayah tersebut.
-***
